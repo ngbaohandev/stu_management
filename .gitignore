@@ -1,0 +1,131 @@
+# Build directories
+build/
+bin/
+debug/
+release/
+
+# CMake generated files
+CMakeCache.txt
+CMakeFiles/
+CMakeScripts/
+Makefile
+cmake_install.cmake
+install_manifest.txt
+compile_commands.json
+CTestTestfile.cmake
+_deps/
+
+# Qt generated files
+*.pro.user
+*.pro.user.*
+ui_*.h
+moc_*.cpp
+moc_*.h
+qrc_*.cpp
+*_autogen/
+*.qmake.stash
+
+# Qt Creator files
+*.user
+*.user.*
+*.autosave
+
+# Ninja build files
+.ninja_deps
+.ninja_log
+build.ninja
+rules.ninja
+
+# Visual Studio Code files
+.vscode/
+*.code-workspace
+
+# IDEs
+.idea/
+*.cbp
+*.layout
+*.depend
+
+# OS generated files
+# Windows
+Thumbs.db
+Desktop.ini
+*.lnk
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Linux
+*~
+.directory
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+*.swp
+*.swo
+*~
+
+# Log files
+*.log
+
+# Compiled Object files
+*.slo
+*.lo
+*.o
+*.obj
+
+# Precompiled Headers
+*.gch
+*.pch
+
+# Compiled Dynamic libraries
+*.so
+*.dylib
+*.dll
+
+# Fortran module files
+*.mod
+*.smod
+
+# Compiled Static libraries
+*.lai
+*.la
+*.a
+*.lib
+
+# Executables
+*.exe
+*.out
+*.app
+
+# Package files
+*.7z
+*.dmg
+*.gz
+*.iso
+*.jar
+*.rar
+*.tar
+*.zip
+
+# Qt translation files (keep source .ts files, ignore compiled .qm)
+*.qm
+
+# Qt resource cache
+*.qrc.depends
+
+# QtCreator CMake
+CMakeLists.txt.user*
+
+# Backup files
+*~
+*.backup
+*.bak
+*.orig
+
+# Testing
+Testing/

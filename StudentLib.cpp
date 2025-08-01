@@ -85,7 +85,7 @@ void StudentManager::displayAll() const {
 }
 
 bool StudentManager::saveToCSV() const {
-    ofstream file(filename, ios::app);
+    ofstream file(filename); // Remove ios::app to overwrite instead of append
     if (!file.is_open()) {
         cout << "Error: Could not open file for writing!" << endl;
         return false;
@@ -118,4 +118,43 @@ bool StudentManager::loadFromCSV() {
 
 size_t StudentManager::getCount() const {
     return students.size();
+}
+
+// New methods for GUI integration
+const std::vector<STUDENT>& StudentManager::getAllStudents() const {
+    return students;
+}
+
+STUDENT StudentManager::getStudent(size_t index) const {
+    if (index < students.size()) {
+        return students[index];
+    }
+    return STUDENT(); // Return default student if index out of bounds
+}
+
+bool StudentManager::removeStudent(size_t index) {
+    if (index < students.size()) {
+        students.erase(students.begin() + index);
+        return true;
+    }
+    return false;
+}
+
+bool StudentManager::updateStudent(size_t index, const STUDENT& student) {
+    if (index < students.size()) {
+        students[index] = student;
+        return true;
+    }
+    return false;
+}
+
+std::vector<STUDENT> StudentManager::searchByName(const std::string& name) const {
+    std::vector<STUDENT> results;
+    for (const auto& student : students) {
+        std::string studentName = student.getName();
+        if (studentName.find(name) != std::string::npos) {
+            results.push_back(student);
+        }
+    }
+    return results;
 }

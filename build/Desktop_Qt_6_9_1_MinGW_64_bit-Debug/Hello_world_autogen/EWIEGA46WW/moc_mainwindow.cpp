@@ -7,6 +7,7 @@
 *****************************************************************************/
 
 #include "../../../../mainwindow.h"
+#include <QtGui/qtextcursor.h>
 #include <QtCore/qmetatype.h>
 
 #include <QtCore/qtmochelpers.h>
@@ -39,16 +40,52 @@ template <> constexpr inline auto MainWindow::qt_create_metaobjectdata<qt_meta_t
     namespace QMC = QtMocConstants;
     QtMocHelpers::StringRefStorage qt_stringData {
         "MainWindow",
-        "on_pushButton_pressed",
+        "addStudent",
         "",
-        "on_pushButton_released"
+        "editStudent",
+        "deleteStudent",
+        "searchStudent",
+        "clearSearch",
+        "refreshTable",
+        "saveToFile",
+        "loadFromFile",
+        "exportToCSV",
+        "onUserInfo",
+        "onLogout",
+        "onAbout",
+        "onExit",
+        "onTableSelectionChanged"
     };
 
     QtMocHelpers::UintData qt_methods {
-        // Slot 'on_pushButton_pressed'
+        // Slot 'addStudent'
         QtMocHelpers::SlotData<void()>(1, 2, QMC::AccessPrivate, QMetaType::Void),
-        // Slot 'on_pushButton_released'
+        // Slot 'editStudent'
         QtMocHelpers::SlotData<void()>(3, 2, QMC::AccessPrivate, QMetaType::Void),
+        // Slot 'deleteStudent'
+        QtMocHelpers::SlotData<void()>(4, 2, QMC::AccessPrivate, QMetaType::Void),
+        // Slot 'searchStudent'
+        QtMocHelpers::SlotData<void()>(5, 2, QMC::AccessPrivate, QMetaType::Void),
+        // Slot 'clearSearch'
+        QtMocHelpers::SlotData<void()>(6, 2, QMC::AccessPrivate, QMetaType::Void),
+        // Slot 'refreshTable'
+        QtMocHelpers::SlotData<void()>(7, 2, QMC::AccessPrivate, QMetaType::Void),
+        // Slot 'saveToFile'
+        QtMocHelpers::SlotData<void()>(8, 2, QMC::AccessPrivate, QMetaType::Void),
+        // Slot 'loadFromFile'
+        QtMocHelpers::SlotData<void()>(9, 2, QMC::AccessPrivate, QMetaType::Void),
+        // Slot 'exportToCSV'
+        QtMocHelpers::SlotData<void()>(10, 2, QMC::AccessPrivate, QMetaType::Void),
+        // Slot 'onUserInfo'
+        QtMocHelpers::SlotData<void()>(11, 2, QMC::AccessPrivate, QMetaType::Void),
+        // Slot 'onLogout'
+        QtMocHelpers::SlotData<void()>(12, 2, QMC::AccessPrivate, QMetaType::Void),
+        // Slot 'onAbout'
+        QtMocHelpers::SlotData<void()>(13, 2, QMC::AccessPrivate, QMetaType::Void),
+        // Slot 'onExit'
+        QtMocHelpers::SlotData<void()>(14, 2, QMC::AccessPrivate, QMetaType::Void),
+        // Slot 'onTableSelectionChanged'
+        QtMocHelpers::SlotData<void()>(15, 2, QMC::AccessPrivate, QMetaType::Void),
     };
     QtMocHelpers::UintData qt_properties {
     };
@@ -72,8 +109,20 @@ void MainWindow::qt_static_metacall(QObject *_o, QMetaObject::Call _c, int _id, 
     auto *_t = static_cast<MainWindow *>(_o);
     if (_c == QMetaObject::InvokeMetaMethod) {
         switch (_id) {
-        case 0: _t->on_pushButton_pressed(); break;
-        case 1: _t->on_pushButton_released(); break;
+        case 0: _t->addStudent(); break;
+        case 1: _t->editStudent(); break;
+        case 2: _t->deleteStudent(); break;
+        case 3: _t->searchStudent(); break;
+        case 4: _t->clearSearch(); break;
+        case 5: _t->refreshTable(); break;
+        case 6: _t->saveToFile(); break;
+        case 7: _t->loadFromFile(); break;
+        case 8: _t->exportToCSV(); break;
+        case 9: _t->onUserInfo(); break;
+        case 10: _t->onLogout(); break;
+        case 11: _t->onAbout(); break;
+        case 12: _t->onExit(); break;
+        case 13: _t->onTableSelectionChanged(); break;
         default: ;
         }
     }
@@ -99,14 +148,14 @@ int MainWindow::qt_metacall(QMetaObject::Call _c, int _id, void **_a)
     if (_id < 0)
         return _id;
     if (_c == QMetaObject::InvokeMetaMethod) {
-        if (_id < 2)
+        if (_id < 14)
             qt_static_metacall(this, _c, _id, _a);
-        _id -= 2;
+        _id -= 14;
     }
     if (_c == QMetaObject::RegisterMethodArgumentMetaType) {
-        if (_id < 2)
+        if (_id < 14)
             *reinterpret_cast<QMetaType *>(_a[0]) = QMetaType();
-        _id -= 2;
+        _id -= 14;
     }
     return _id;
 }
